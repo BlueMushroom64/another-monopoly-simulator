@@ -16,6 +16,18 @@ We then find the value that had the largest difference between 2 consecutive ite
 
 that is our benchmark
 
+
+## how to use?
+
+1. download the python
+2. download the file
+3. you may choose to open the file to change how often it prints. By default it prints every 3.5 million iterations. You can change if that number remains constant, the starting number and the factor it increases by in the code
+4. run the python
+5. behold your beautiful results
+6. want to leave? the program stores the saved information every print statement. The files are created in the same folder as you place the python file and will be re-opened when you re-run the python file
+7. profit
+8. win monopoly because you're a nerd (someone had to say it)
+
 ## example result:
 
 ```
@@ -73,3 +85,7 @@ that is our benchmark
 | Iterations: 2147483648                                                  Iterations per second: 346321.24243087554 |  
 +-------------------------------------------------------------------------------------------------------------------+  
 ```
+
+## contact
+
+any issues or queries best place to reach me is on the discord @bluemushroom64 I am generally chronically online so you shouldn't wait too long for a response from me and my DMs are always open :3
