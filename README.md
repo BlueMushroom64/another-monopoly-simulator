@@ -21,7 +21,7 @@ that is our benchmark
 
 1. download the python
 2. download the file
-3. you may choose to open the file to change how often it prints. By default it prints every 3.5 million iterations. You can change if that number remains constant, the starting number and the factor it increases by in the code
+3. you may choose to open the file to change how often it prints. By default it prints every 5 million iterations. You can change if that number remains constant, the starting number and the factor it increases by in the code
 4. run the python
 5. behold your beautiful results
 6. want to leave? the program stores the saved information every print statement. The files are created in the same folder as you place the python file and will be re-opened when you re-run the python file
