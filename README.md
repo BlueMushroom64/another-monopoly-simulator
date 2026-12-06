@@ -7,12 +7,15 @@ Player B attempts to roll to escape. Before their 3rd roll, they will use any ch
 
 Note the difference between "JUST VISITING" and "JAIL"
 
-what is BlueMushroom64's benchmark of data stability?
+# what is BlueMushroom64's benchmark of data stability?
+
 we calculate every value in the main table as seen here for 101 iterations.
+
 We then find the value that had the largest difference between 2 consecutive iterations
+
 that is our benchmark
 
-example result:
+# example result:
 
 +-------------------------------------------------------+   +-------------------------------------------------------+
 |               Results for Player A:                   |   |               Results for Player B:                   |
