@@ -53,12 +53,16 @@ lowesteverbenchmark = float("inf")
 
 f = "{:.10f}" # the format we use to make each decimal output 10 d.p
 
-CONSTANTINTERVAL = False # Whether the program should maintain the same interval throughout the code
-interval = 1 # How many iterations will the program run before printing and saving results
-intervalIncreaseRate = 2 # the number that interval will multiply by after each print statement (note that this is wrapped in a ceiling function). This will only happen if CONSTANTINTERVAL == False
-
 iterations = 0 # keep track of how many iterations this program has run. This increases at the same rate as diceRolls but fully resets upon restarting the program even when continuing from old data
 startTime = time.perf_counter()
+
+# ---------------------------------------------------------------
+# MODIFY INTERVAL INCREASE OPTIONS HERE:
+# ---------------------------------------------------------------
+
+CONSTANTINTERVAL = True # Whether the program should maintain the same interval throughout the code
+interval = 5000000 # How many iterations will the program run before printing and saving results
+intervalIncreaseRate = 2 # the number that interval will multiply by after each print statement (note that this is wrapped in a ceiling function). This will only happen if CONSTANTINTERVAL == False
 
 # ---------------------------------------------------------------
 # restore saved simulation progress
